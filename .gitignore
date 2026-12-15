@@ -1,0 +1,7 @@
+Raw Data/*
+!Raw Data/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
