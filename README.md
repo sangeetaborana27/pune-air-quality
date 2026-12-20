@@ -98,7 +98,7 @@ The file is in `Dashboard/pune_aqi_dashboard.pbix` and reads from PostgreSQL tab
 - CPCB data for recent months is provisional and may be revised.
 - A few extreme PM2.5 readings (May 2020, Aug 2022) look like sensor errors or conflict with the reported AQI. They were kept and do not affect model training.
 - AQI and a single pollutant can disagree on a given day, since AQI is a city-level figure.
-- Forecasts use only today's data, so sudden jumps (for example fireworks nights) are hard to predict. Using tomorrow's weather forecast is untested future work.
+- Sudden jumps (for example fireworks nights) are hard to forecast from daily data. Adding a Diwali-date feature, or even perfect next-day weather as an upper bound, did not improve results. A 90% upper-bound forecast covered 91% of days but none of the 31 one-day rises of 40+ AQI points in the test periods, so the model should be read as a warning for generally bad days, not a spike predictor.
 - The rain-AQI link is confounded by season. Only about five Diwali years are available.
 
 ## Repository structure
@@ -128,4 +128,4 @@ pune-air-quality/
 Python (pandas, NumPy, scikit-learn, TensorFlow, Matplotlib, Seaborn), PostgreSQL, SQL (window functions, CTEs, gaps-and-islands), Power BI (DAX), Git.
 
 ## Author
-Sangeeta Borana | [LinkedIn](https://www.linkedin.com/in/sangeeta-borana-27b48326b) | [GitHub](https://github.com/sangeetaborana27/pune-air-quality)
+Sangeeta Borana | [LinkedIn](https://www.linkedin.com/in/sangeeta-borana-27b48326b) | [GitHub](https://github.com/sangeetaborana27)

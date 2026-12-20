@@ -75,3 +75,9 @@ SELECT * FROM diwali_dates ORDER BY year;
 
 
 SELECT date, pm25, pm10, aqi FROM aqi_daily WHERE pm25 > 300 ORDER BY pm25 DESC;
+
+
+SELECT * FROM aqi_daily;
+SELECT * FROM diwali_dates;
+SELECT * FROM diwali_summary;
+SELECT * FROM forecast_results;
