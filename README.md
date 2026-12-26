@@ -128,4 +128,4 @@ pune-air-quality/
 Python (pandas, NumPy, scikit-learn, TensorFlow, Matplotlib, Seaborn), PostgreSQL, SQL (window functions, CTEs, gaps-and-islands), Power BI (DAX), Git.
 
 ## Author
-Sangeeta Borana | [LinkedIn](https://www.linkedin.com/in/sangeeta-borana-27b48326b) | [GitHub](https://github.com/sangeetaborana27)
+Sangeeta Borana | [LinkedIn](www.linkedin.com/in/sangeeta-borana) | [GitHub](https://github.com/sangeetaborana27)
